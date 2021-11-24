@@ -27,7 +27,12 @@ How to maintain
 ### For reference compositions (to keep them maintainable):
 
 - always use the Virtual Reality map (perfectly flat terrain)
-- when placing / moving objects, toggle snap to grid (1m)
+- before placing any composition, always start with a fresh mission (Ctrl+N),
+  do not place/save multiple compositions in one session
+- if placing down Default Modules (Coop/PvP), place down Systems (F5) --> A3AA -->
+  Execute Code inhibit (Eden) module somewhere away from your working area
+- before placing / moving any objects, enable Translation Grid on the toolbar -
+  this makes everything snap snap to grid (1m)
   - after placing down the composition (to edit+save it), move the units
     around a bit, to snap them to the grid (they're not on the grid after
     placement)
